@@ -32,6 +32,11 @@ Going from 24V to 48V shifts the point from which the torque drops off to the ri
 Use: [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
 -->
 
+### How fast can your printer go by EddieTheEngineer
+
+[![Eddie the engineer "How fast can your printer go"](https://www.youtube.com/watch?v=lftsMrksdTA/0.jpg)](https://www.youtube.com/watch?v=lftsMrksdTA)
+
+
 ### E3D High Torque vs LDO 60mm by Vez
 
 [![E3D High Torque vs LDO 60mm by Vez](https://img.youtube.com/vi/5p1n0G8H4cE/0.jpg)](https://www.youtube.com/watch?v=5p1n0G8H4cE)
