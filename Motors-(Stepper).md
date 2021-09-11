@@ -34,7 +34,7 @@ Use: [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.
 
 ### How fast can your printer go by EddieTheEngineer
 
-[![Eddie the engineer "How fast can your printer go"](https://www.youtube.com/watch?v=lftsMrksdTA/0.jpg)](https://www.youtube.com/watch?v=lftsMrksdTA)
+[![Eddie the engineer: How fast can your printer go](https://img.youtube.com/vi/lftsMrksdTA/0.jpg)](https://www.youtube.com/watch?v=lftsMrksdTA)
 
 
 ### E3D High Torque vs LDO 60mm by Vez
