@@ -1,3 +1,6 @@
 * [Overview ](https://github.com/VzBot3D/VzBot/wiki)
 * [Sourcing](https://github.com/VzBot3D/VzBot/wiki/Sourcing)
 * [Building](https://github.com/VzBot3D/VzBot/wiki/Buiding)
+  * [Frame](https://github.com/VzBot3D/VzBot/wiki/Frame)
+  * [Bed Assembly](https://github.com/VzBot3D/VzBot/wiki/Bed-Assembly)
+  * [Z-Axis Assembly](https://github.com/VzBot3D/VzBot/wiki/Z-Axis-Assembly)
