@@ -11,5 +11,6 @@ The parts should be printed in ABS, as higher temperatures occur in the chamber 
 
 ## Print Settings
 * Layer height: 0.2 mm
-* Perimeters: 3
-* Infill: 20 %
+* Perimeters: 4
+* Infill: 40 %
+* Bottom/Top layers: 4
