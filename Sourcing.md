@@ -2,6 +2,8 @@
 
 Sourcing guide and bill of materials can be found in this [Google Spreadsheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vRcSU4Q64KYOp-LAiP7TuaYj2wUKYjzLJZtz1WzjduazuDN_Ze6Puz3QDpHpJgBslCusr73KnnPdPPH/pubhtml).
 
+The BOM is still work in progress and and is not perfect, especially the fasteners are unfinished. Please check whether the entries make sense!
+
 # Printed Parts
 
 ## Material Choice
