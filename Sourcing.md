@@ -1,7 +1,8 @@
 # Bill of Materials (BOM)
 
-More information coming
+Sourcing guide and bill of materials can be found in this [Google Spreadsheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vRcSU4Q64KYOp-LAiP7TuaYj2wUKYjzLJZtz1WzjduazuDN_Ze6Puz3QDpHpJgBslCusr73KnnPdPPH/pubhtml).
 
 # Printed Parts
 
-More information coming
+## Material Choice
+The parts should be printed in ABS, as higher temperatures occur in the chamber and especially at the printhead. Esun ABS+ is recommended as it is easier to print than others.
