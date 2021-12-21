@@ -8,3 +8,8 @@ The BOM is still work in progress and and is not perfect, especially the fastene
 
 ## Material Choice
 The parts should be printed in ABS, as higher temperatures occur in the chamber and especially at the printhead. Esun ABS+ is recommended as it is easier to print than others.
+
+## Print Settings
+* Layer height: 0.2 mm
+* Perimeters: 3
+* Infill: 20 %
