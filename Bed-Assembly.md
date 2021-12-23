@@ -34,22 +34,43 @@ If you still wish to add a higher heating power to your X5S heat bed, check the 
 ## 2. Mount the screws and t-nuts to the lead screw support  (2x)
 
 * Lead screw support
-* M4 10mm Bolts 
+* M4 x 10mm Bolts 
 * M4 T Nuts 
-* Oldham Coupler (Printed Part)
+* Optional: Oldham Coupler (Printed Part)
 
-![05](https://user-images.githubusercontent.com/92531752/147290890-b317816f-9537-42c5-bbff-6c438e68e6ec.png)
+![05](https://user-images.githubusercontent.com/92531752/147294534-093ce3a5-5895-4061-930b-2dc899dbbfd4.png)
+
+## 3. Mount the screws and t-nuts to the bed support (6x)
+* Bed support
+* M4 x 10 Bolts
+* M4 T Nuts
+
+![06](https://user-images.githubusercontent.com/92531752/147293990-1ae90528-256f-442f-bdb8-812fb38a74f5.png)
 
 # Assembly
 
 ## 1. Screw the profiles together
-* 
-
 ![01](https://user-images.githubusercontent.com/92531752/147246993-6e949593-5e6b-417b-8c63-b9a362628fa5.png)
 
-## 2. Screw in the Bearing Mount
+## 2. Tap the front left profile
+![10](https://user-images.githubusercontent.com/92531752/147294777-b1a6f1ed-9057-4f61-ab51-dd1d2ec83317.png)
 
+## 3. Screw in the Bearing Mount
 ![02](https://user-images.githubusercontent.com/92531752/147246999-e16b557a-8cb4-4241-9aae-32a8922e6642.png)
 
-## Screw in the Lead Screw Support
+## 4. Screw in the Lead Screw Support
 ![03](https://user-images.githubusercontent.com/92531752/147247002-9fadfa2e-6094-4574-ab5a-cb03413d4815.png)
+
+## 5. Screw in the Bed Support
+![07](https://user-images.githubusercontent.com/92531752/147293983-7006399d-ed49-450b-9199-20051938f53c.png)
+
+## 6. Screw in the Z-Stopper and add the Z-Endstop screw
+<img width="60%"  src="https://user-images.githubusercontent.com/92531752/147295016-1cc73b17-cafc-4a23-8478-b5990759376b.png">
+<img width="60%"  src="https://user-images.githubusercontent.com/92531752/147293987-2d6edf9d-6b9e-4043-8aed-94bee6908f9a.png">
+
+
+
+## 7. Screw in the Chain Mount
+<img width="60%"  src="https://user-images.githubusercontent.com/92531752/147295018-800369eb-86ad-44a6-89ae-2042c838d65b.png">
+<img width="60%"  src="https://user-images.githubusercontent.com/92531752/147293989-8fa45f25-0908-4a8d-bba3-d4fd72b6a406.png">
+
