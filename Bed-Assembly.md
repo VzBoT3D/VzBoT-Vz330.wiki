@@ -1,8 +1,10 @@
-
+# Overview 
 ![BedAssemblybom](https://user-images.githubusercontent.com/37383368/138749011-b5b951f9-48df-43e4-a989-0d8081970531.PNG)
 
 Your choice of printing surface (Look in the main printer BOM for suggestion). If you use the stock X5S heat bed, a glass on top is recommended. We will have a Cast Aluminum Bed plate soon for sale.
 If you still wish to add a higher heating power to your X5S heat bed, check the main BOM for 310x310 silicon heatpad
+
+# Required Parts
 
 | Quantity | Part                         | Image             | comment  | Links  |
 | ------ | ----                           | -------              | -----  | -----	|
@@ -18,3 +20,20 @@ If you still wish to add a higher heating power to your X5S heat bed, check the 
 | 1       | 330x330 X5S heat bed |  | We will soon have a custom bed plate 6mm | https://s.click.aliexpress.com/e/_9QWpAB |
 | 2       | 390mm 2020 profile | ![image](https://user-images.githubusercontent.com/37383368/138796132-2633c5c2-7e22-4e87-a046-c664f2259d13.png) | | |
 | 2       | 260mm 2020 profile | ![image](https://user-images.githubusercontent.com/37383368/138796132-2633c5c2-7e22-4e87-a046-c664f2259d13.png) | | | 
+
+# Preassembly
+
+## 1. Press the bearings into the bearing holder and mount the screws with the t-nuts (4x)
+
+## 
+
+# Assembly
+
+## 1. Screw the profiles together
+![01](https://user-images.githubusercontent.com/92531752/147246993-6e949593-5e6b-417b-8c63-b9a362628fa5.png)
+
+## Screw in the Bearing Mount
+![02](https://user-images.githubusercontent.com/92531752/147246999-e16b557a-8cb4-4241-9aae-32a8922e6642.png)
+
+## Screw in the Lead Screw Support
+![03](https://user-images.githubusercontent.com/92531752/147247002-9fadfa2e-6094-4574-ab5a-cb03413d4815.png)
