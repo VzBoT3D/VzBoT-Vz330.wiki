@@ -6,18 +6,6 @@ If you still wish to add a higher heating power to your X5S heat bed, check the 
 
 # Printed Parts
 
-
-
-
-
-
-
-
-![Bed Spring Support]()
-![Z Chain Mount]()
-![Z Stopper]()
-![Bearing Holder]()
-
 | Quantity | Part |  Image |
 | :---: | :---: | :---: | 
 |4x| [Bearing Mount](https://github.com/VzBot3D/VzBot/raw/master/Assemblies%20BOM%20and%20STL/Bed%20Assembly/STLs/Bearing%20Mount10mm.stl)| <img width="200"  src="https://user-images.githubusercontent.com/92531752/147352829-7c509b17-b2b1-4ec4-a026-ced51751b69a.png">  |
@@ -25,6 +13,7 @@ If you still wish to add a higher heating power to your X5S heat bed, check the 
 |6x| [Bed Spring Support](https://github.com/VzBot3D/VzBot/raw/master/Assemblies%20BOM%20and%20STL/Bed%20Assembly/STLs/BedSpringSupport.stl) | <img width="200"  src="https://user-images.githubusercontent.com/92531752/147352823-4a5eb628-29f8-4275-9a5d-3bcf5d380c4a.png"> | 
 |1x||<img width="200"  src="https://user-images.githubusercontent.com/92531752/147352827-7f96be19-564f-4350-91b4-f588625f7e94.png">|
 |1x|[Z Chain Mount](https://github.com/VzBot3D/VzBot/raw/master/Assemblies%20BOM%20and%20STL/Bed%20Assembly/STLs/Z%20chain%20Mount.stl)|<img width="200"  src="https://user-images.githubusercontent.com/92531752/147352825-9fe61724-5b9c-4c37-99cb-57b1633fca6b.png">|
+|2x|Oldham Coupler| |
  
 
 
