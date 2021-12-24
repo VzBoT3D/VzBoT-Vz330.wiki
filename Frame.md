@@ -7,13 +7,14 @@ The frame is connected via blind joints. Nero 3D has a good informational video 
 
 # Preparatory work
 
-## 1. Tap M5 threads for I and V type or M6 threads into the end of all **4020** alumuminium profiles.
+## 1. Tap threads into all 4020 profiles
+* M5 threads for I and V type or M6 threads for B type profiles
 <img width="50%" src="https://user-images.githubusercontent.com/92531752/147335984-d25b8fa6-553d-4d74-b8b8-fcc9292c107b.png">
 
-## 2. Drill clearance at the end of all **2020** aluminium profiles facing the same direction for each profile.
+## 2. Drill clearance at the end of all **2020** aluminium profiles facing the same direction for each profile
 <img width="50%" src="https://user-images.githubusercontent.com/92531752/147335992-c5ad3e26-3859-446e-902a-4e9962384af0.png">
 
-## 3. Screw in the button head screws in all tapped holes, so that they are not fully screwed in by about 3 mm.
+## 3. Screw in the button head screws in all tapped holes, so that they are not fully screwed in by about 3 mm
 <img width="50%" src="https://user-images.githubusercontent.com/92531752/147335984-d25b8fa6-553d-4d74-b8b8-fcc9292c107b.png">
 
 
