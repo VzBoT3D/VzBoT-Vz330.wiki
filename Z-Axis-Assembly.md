@@ -72,3 +72,7 @@ BOM is for 1 side. You will need 2 of these
 [Add Image here]
 3. Lay the bed assembly down on the pieces and roughly align the holes with each other.
 4. Slide the linear guides from the top into the bearings of the bed and into the lower rod .
+
+## Aligning the Z Assembly
+Video how to align the frame:
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/JvF-UNoDB_I/0.jpg)](https://www.youtube.com/watch?v=JvF-UNoDB_I)
