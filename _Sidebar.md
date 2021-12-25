@@ -4,5 +4,9 @@
   * [Frame](https://github.com/VzBot3D/VzBot/wiki/Frame)
   * [Bed Assembly](https://github.com/VzBot3D/VzBot/wiki/Bed-Assembly)
   * [Z-Axis Assembly](https://github.com/VzBot3D/VzBot/wiki/Z-Axis-Assembly)
+  * Gantry
+    * [Print Head Alu CF](https://github.com/VzBot3D/VzBot/wiki/Print-Head-Alu-CF)
+      * [Direct Drive](https://github.com/VzBot3D/VzBot/wiki/Direct-Drive)
+      * [Bowden](https://github.com/VzBot3D/VzBot/wiki/Bowden-Configurations)
 * [Further Information](https://github.com/VzBot3D/VzBot/wiki/Further-Information)
   * [Motor (Stepper)](https://github.com/VzBot3D/VzBot/wiki/Motors-(Stepper))
