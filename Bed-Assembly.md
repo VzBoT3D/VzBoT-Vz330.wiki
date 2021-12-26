@@ -11,7 +11,7 @@ If you still wish to add a higher heating power to your X5S heat bed, check the 
 |4x| [Bearing Mount](https://github.com/VzBot3D/VzBot/raw/master/Assemblies%20BOM%20and%20STL/Bed%20Assembly/STLs/Bearing%20Mount10mm.stl)| <img width="200"  src="https://user-images.githubusercontent.com/92531752/147352829-7c509b17-b2b1-4ec4-a026-ced51751b69a.png">  |
 |2x| [Lead Screw Support](https://github.com/VzBot3D/VzBot/raw/master/Assemblies%20BOM%20and%20STL/Bed%20Assembly/STLs/LeadScrewSupport.stl) |<img width="200"  src="https://user-images.githubusercontent.com/92531752/147353000-6b0e5a58-7ec2-4e19-8af2-8f15ed0bfee2.png">|  
 |6x| [Bed Spring Support](https://github.com/VzBot3D/VzBot/raw/master/Assemblies%20BOM%20and%20STL/Bed%20Assembly/STLs/BedSpringSupport.stl) | <img width="200"  src="https://user-images.githubusercontent.com/92531752/147352823-4a5eb628-29f8-4275-9a5d-3bcf5d380c4a.png"> | 
-|1x||<img width="200"  src="https://user-images.githubusercontent.com/92531752/147352827-7f96be19-564f-4350-91b4-f588625f7e94.png">|
+|1x|[Z Stopper](https://github.com/VzBot3D/VzBot/raw/master/Assemblies%20BOM%20and%20STL/Bed%20Assembly/STLs/Z%20height%20adjustement%20screw%20mount.stl)|<img width="200"  src="https://user-images.githubusercontent.com/92531752/147352827-7f96be19-564f-4350-91b4-f588625f7e94.png">|
 |1x|[Z Chain Mount](https://github.com/VzBot3D/VzBot/raw/master/Assemblies%20BOM%20and%20STL/Bed%20Assembly/STLs/Z%20chain%20Mount.stl)|<img width="200"  src="https://user-images.githubusercontent.com/92531752/147352825-9fe61724-5b9c-4c37-99cb-57b1633fca6b.png">|
 |2x|Oldham Coupler| |
  
@@ -63,29 +63,45 @@ If you still wish to add a higher heating power to your X5S heat bed, check the 
 # Assembly
 
 ## 1. Screw the profiles together
+* 2x 390 mm profile
+* 2x 260 mm profile 
+* L internal corner Joiner OR [blind joint connection](https://github.com/VzBot3D/VzBot/wiki/Frame)
 ![01](https://user-images.githubusercontent.com/92531752/147246993-6e949593-5e6b-417b-8c63-b9a362628fa5.png)
 
 ## 2. Tap the front left profile
+M5 for V and I type profiles or M6 for B type
 ![10](https://user-images.githubusercontent.com/92531752/147294777-b1a6f1ed-9057-4f61-ab51-dd1d2ec83317.png)
 
 ## 3. Screw in the Bearing Mount
+* 4 x Bearing Mount
 ![02](https://user-images.githubusercontent.com/92531752/147246999-e16b557a-8cb4-4241-9aae-32a8922e6642.png)
 
 ## 4. Screw in the Lead Screw Support
+* 2 x Lead Screw Support
 ![03](https://user-images.githubusercontent.com/92531752/147247002-9fadfa2e-6094-4574-ab5a-cb03413d4815.png)
 
-## 5. Screw in the Bed Support
+## 5. Screw in the Bed Spring Support
+* 6 x Bed Spring Support
 ![07](https://user-images.githubusercontent.com/92531752/147293983-7006399d-ed49-450b-9199-20051938f53c.png)
 
 ## 6. Screw in the Z-Stopper and add the Z-Endstop screw
+* Z Stopper
+* M5 x 20  
+* M3 x 30
+* M3 Nut
+* M3 Wing Nut
 <img width="60%"  src="https://user-images.githubusercontent.com/92531752/147295016-1cc73b17-cafc-4a23-8478-b5990759376b.png">
 <img width="60%"  src="https://user-images.githubusercontent.com/92531752/147293987-2d6edf9d-6b9e-4043-8aed-94bee6908f9a.png">
 
-
-
 ## 7. Screw in the Chain Mount
+* 2 x M4 x 10
+* 2 x M4 T-Nut
+* 2 x M3 x 8
+* 2 x M3 Nut 
 <img width="60%"  src="https://user-images.githubusercontent.com/92531752/147295018-800369eb-86ad-44a6-89ae-2042c838d65b.png">
 <img width="60%"  src="https://user-images.githubusercontent.com/92531752/147293989-8fa45f25-0908-4a8d-bba3-d4fd72b6a406.png">
 
-## 8. Mount the Bed
-![BedFinal](https://user-images.githubusercontent.com/92531752/147355054-d5e04bc1-14cd-4e41-a20f-d248b4ac77dd.png)
+## 8. Next Step Z Assembly
+**The Bed Should be mounted after assembling the Z Assembly.**  
+
+**[Next](https://github.com/VzBot3D/VzBot/wiki/Z-Axis-Assembly)**
