@@ -73,18 +73,17 @@ M5 for V and I type profiles or M6 for B type
 ![10](https://user-images.githubusercontent.com/92531752/147294777-b1a6f1ed-9057-4f61-ab51-dd1d2ec83317.png)
 
 ## 3. Screw in the Bearing Mount
-* 4 x Bearing Mount
-
+* 4 x Bearing Mount  
 **Caution: Do not tighten screws completely, so that the parts can still be moved by hand.**
 ![02](https://user-images.githubusercontent.com/92531752/147246999-e16b557a-8cb4-4241-9aae-32a8922e6642.png)
 
 ## 4. Screw in the Lead Screw Support
-* 2 x Lead Screw Support
+* 2 x Lead Screw Support  
 **Caution: Do not tighten screws completely, so that the parts can still be moved by hand.**
 ![03](https://user-images.githubusercontent.com/92531752/147247002-9fadfa2e-6094-4574-ab5a-cb03413d4815.png)
 
 ## 5. Screw in the Bed Spring Support
-* 6 x Bed Spring Support
+* 6 x Bed Spring Support  
 **Caution: Do not tighten screws completely, so that the parts can still be moved by hand.**
 ![07](https://user-images.githubusercontent.com/92531752/147293983-7006399d-ed49-450b-9199-20051938f53c.png)
 
