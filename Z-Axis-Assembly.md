@@ -9,8 +9,10 @@
 |1x| [Z motor upper bracket](https://github.com/VzBot3D/VzBot/raw/master/Assemblies%20BOM%20and%20STL/Z%20assembly/Single%20Motor%20Mount/STLs/Z%20motor%20upper%20bracket.stl)| <img width="200"  src="https://user-images.githubusercontent.com/37383368/138626003-21939db5-5d91-423e-9b95-10e70b5e3e42.png">  |
 |1x| [Z Lead screw lower bracket](https://github.com/VzBot3D/VzBot/raw/master/Assemblies%20BOM%20and%20STL/Z%20assembly/Z%20Lead%20screw%20bracket%20-%20Single%20Motor/STLs/Z%20Lead%20screw%20lower%20bracket.stl)| <img width="200"  src="">  |
 |x| [Z Lead screw upper bracket](https://github.com/VzBot3D/VzBot/raw/master/Assemblies%20BOM%20and%20STL/Z%20assembly/Z%20Lead%20screw%20bracket%20-%20Single%20Motor/STLs/Z%20Lead%20screw%20upper%20bracket.stl)| <img width="200"  src="">  |
-|x| []()| <img width="200"  src="">  |
-|x| []()| <img width="200"  src="">  |
+|x| [Lower rod mount-10mm](https://github.com/VzBot3D/VzBot/raw/master/Assemblies%20BOM%20and%20STL/Z%20assembly/Z%20Lower%20Rod%20Mount/STLs/Z%20Lower%20rod%20mount-10mm.stl)| <img width="200"  src="">  |
+|x| [Lower rod mount-10mm](https://github.com/VzBot3D/VzBot/raw/master/Assemblies%20BOM%20and%20STL/Z%20assembly/Z%20Lower%20Rod%20Mount/STLs/Z%20Lower%20rod%20mount-10mm.stl)| <img width="200"  src="">  |
+|x| [upper Rod Mount-10mm](https://github.com/VzBot3D/VzBot/raw/master/Assemblies%20BOM%20and%20STL/Z%20assembly/Z%20Upper%20Rod%20Mount/STLs/Z%20upper%20Rod%20Mount-10mm.stl)| <img width="200"  src="">  |
+|x| [upper Rod Mount clamp-10mm](https://github.com/VzBot3D/VzBot/raw/master/Assemblies%20BOM%20and%20STL/Z%20assembly/Z%20Upper%20Rod%20Mount/STLs/Z%20upper%20Rod%20Mount%20clamp-10mm.stl)| <img width="200"  src="">  |
 
 
 
