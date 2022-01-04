@@ -1,7 +1,23 @@
-# Basic Parts
-
+# Overview
 <img src="https://user-images.githubusercontent.com/37383368/138384400-df05d697-9a5b-4ba5-bdaf-9cb3f5d44e45.png" width=80%>
-  
+
+# Printed Parts
+
+| Quantity | Part |  Image |
+| :---: | :---: | :---: | 
+|1x| [Z motor Lower bracket](https://github.com/VzBot3D/VzBot/raw/master/Assemblies%20BOM%20and%20STL/Z%20assembly/Single%20Motor%20Mount/STLs/Z%20motor%20Lower%20bracket.stl)| <img width="200"  src="https://user-images.githubusercontent.com/37383368/138626003-21939db5-5d91-423e-9b95-10e70b5e3e42.png">  |
+|1x| [Z motor upper bracket](https://github.com/VzBot3D/VzBot/raw/master/Assemblies%20BOM%20and%20STL/Z%20assembly/Single%20Motor%20Mount/STLs/Z%20motor%20upper%20bracket.stl)| <img width="200"  src="https://user-images.githubusercontent.com/37383368/138626003-21939db5-5d91-423e-9b95-10e70b5e3e42.png">  |
+|1x| [Z Lead screw lower bracket](https://github.com/VzBot3D/VzBot/raw/master/Assemblies%20BOM%20and%20STL/Z%20assembly/Z%20Lead%20screw%20bracket%20-%20Single%20Motor/STLs/Z%20Lead%20screw%20lower%20bracket.stl)| <img width="200"  src="">  |
+|x| [Z Lead screw upper bracket](https://github.com/VzBot3D/VzBot/raw/master/Assemblies%20BOM%20and%20STL/Z%20assembly/Z%20Lead%20screw%20bracket%20-%20Single%20Motor/STLs/Z%20Lead%20screw%20upper%20bracket.stl)| <img width="200"  src="">  |
+|x| []()| <img width="200"  src="">  |
+|x| []()| <img width="200"  src="">  |
+
+
+
+
+
+
+# Basic Parts  
 
 | Quantity | Part                         | Image             | comment  | 
 | ------ | ----                           | -------              | -----  | 
