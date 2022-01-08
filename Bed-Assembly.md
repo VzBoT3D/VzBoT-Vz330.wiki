@@ -68,33 +68,30 @@ If you still wish to add a higher heating power to your X5S heat bed, check the 
 * L internal corner Joiner OR [blind joint connection](https://github.com/VzBot3D/VzBot/wiki/Frame)
 ![01](https://user-images.githubusercontent.com/92531752/147246993-6e949593-5e6b-417b-8c63-b9a362628fa5.png)
 
-## 2. Tap the front left profile
-M5 for V and I type profiles or M6 for B type
-![10](https://user-images.githubusercontent.com/92531752/147294777-b1a6f1ed-9057-4f61-ab51-dd1d2ec83317.png)
-
-## 3. Screw in the Bearing Mount
+## 2. Screw in the Bearing Mount
 * 4 x Bearing Mount  
 **Caution: Do not tighten screws completely, so that the parts can still be moved by hand.**
 ![02](https://user-images.githubusercontent.com/92531752/147246999-e16b557a-8cb4-4241-9aae-32a8922e6642.png)
 
-## 4. Screw in the Lead Screw Support
+## 3. Screw in the Lead Screw Support
 * 2 x Lead Screw Support  
 **Caution: Do not tighten screws completely, so that the parts can still be moved by hand.**
 ![03](https://user-images.githubusercontent.com/92531752/147247002-9fadfa2e-6094-4574-ab5a-cb03413d4815.png)
 
-## 5. Screw in the Bed Spring Support
+## 4. Screw in the Bed Spring Support
 * 6 x Bed Spring Support  
 **Caution: Do not tighten screws completely, so that the parts can still be moved by hand.**
 ![07](https://user-images.githubusercontent.com/92531752/147293983-7006399d-ed49-450b-9199-20051938f53c.png)
 
-## 6. Screw in the Z-Stopper and add the Z-Endstop screw
+## 5. Screw in the Z-Stopper and add the Z-Endstop screw
 * Z Stopper
-* M5 x 20  
+* M4 x 10 
+* M4 T-nut 
 * M3 x 30
 * M3 Nut
 * M3 Wing Nut
-<img width="60%"  src="https://user-images.githubusercontent.com/92531752/147295016-1cc73b17-cafc-4a23-8478-b5990759376b.png">
-<img width="60%"  src="https://user-images.githubusercontent.com/92531752/147293987-2d6edf9d-6b9e-4043-8aed-94bee6908f9a.png">
+<img width="60%"  src="https://user-images.githubusercontent.com/37383368/148632237-837d6290-5c2e-413c-b4c4-11823b736c32.png">
+<img width="60%"  src="ttps://user-images.githubusercontent.com/37383368/148632250-b83aba16-d2fd-49b0-9397-64229170836e.png">
 
 ## 7. Screw in the Chain Mount
 * 2 x M4 x 10
