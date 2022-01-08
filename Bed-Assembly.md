@@ -8,7 +8,7 @@ If you still wish to add a higher heating power to your X5S heat bed, check the 
 
 | Quantity | Part |  Image |
 | :---: | :---: | :---: | 
-|4x| [Bearing Mount](https://github.com/VzBot3D/VzBot/raw/master/Assemblies%20BOM%20and%20STL/Bed%20Assembly/STLs/Bearing%20Mount10mm.stl)| <img width="200"  src="https://user-images.githubusercontent.com/92531752/147352829-7c509b17-b2b1-4ec4-a026-ced51751b69a.png">  |
+|4x| [Bearing Mount - lmu10luu](https://github.com/VzBoT3D/VzBoT/raw/master/Assemblies%20BOM%20and%20STL/Bed%20Assembly/STLs/lmu10luu_Mount.stl.stl)| <img width="200"  src="https://user-images.githubusercontent.com/92531752/147352829-7c509b17-b2b1-4ec4-a026-ced51751b69a.png">  |
 |2x| [Lead Screw Support](https://github.com/VzBot3D/VzBot/raw/master/Assemblies%20BOM%20and%20STL/Bed%20Assembly/STLs/LeadScrewSupport.stl) |<img width="200"  src="https://user-images.githubusercontent.com/92531752/147353000-6b0e5a58-7ec2-4e19-8af2-8f15ed0bfee2.png">|  
 |6x| [Bed Spring Support](https://github.com/VzBot3D/VzBot/raw/master/Assemblies%20BOM%20and%20STL/Bed%20Assembly/STLs/BedSpringSupport.stl) | <img width="200"  src="https://user-images.githubusercontent.com/92531752/147352823-4a5eb628-29f8-4275-9a5d-3bcf5d380c4a.png"> | 
 |1x|[Z Stopper](https://github.com/VzBoT3D/VzBoT/blob/master/Assemblies%20BOM%20and%20STL/Bed%20Assembly/STLs/Z%20height%20adjustement%20screw%20mount.stl)|<img width="200"  src="https://user-images.githubusercontent.com/37383368/148632303-8695c3b5-ca27-4c78-b861-305237c3cbe1.png">|
