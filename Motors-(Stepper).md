@@ -8,7 +8,7 @@ For the VzBot project, when using stepper motors, NEMA 17 steppers are recommend
 | ------------- | ------------ | ---- | ---- | ---- | ---- | ---- | ---- |
 | LDO           | LDO-42STH47-2504AC | 47mm | 1.8° | 2.5A | 1.8mH | 1.25Ω | https://www.ratrig.com/hardware2/electronics/nema-17-stepper-motor.html |
 | Wentai        | 42BYGHW811         | 48mm | 1.8° | 2.5A | 1.8mH | 1.25Ω | https://www.aliexpress.com/store/603041/search?SearchText=42BYGHW811 |
-| E3D           | High Torque        | 48mm | 0.9° | 2.8A | 2.8mH | 1.65Ω | https://e3d-online.com/products/motors |
+| E3D           | High Torque        | 48mm | 0.9° | 1.68A | 2.8mH | 1.65Ω | https://e3d-online.com/products/motors |
 
 ## Stepper voltage and different motors
 
