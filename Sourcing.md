@@ -7,7 +7,7 @@ The BOM is still work in progress and and is not perfect, especially the fastene
 # Printed Parts
 
 ## Material Choice
-The parts should be printed in ABS, as higher temperatures occur in the chamber and especially at the printhead. Esun ABS+ is recommended as it is easier to print than others.
+The parts should be printed in ASA or ABS, as higher temperatures occur in the chamber and especially at the printhead. 3DO ASA is an example of one of the different materials available and recommended.
 
 ## Print Settings
 * Layer height: 0.2 mm
